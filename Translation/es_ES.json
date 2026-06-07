@@ -1,4 +1,6 @@
 {
-    "---NEW---": "---------",
-    "fix-accounts-esp": "Corregir cuentas ESP"
+    "csv-file-must-have-at-least-2-columns": "El archivo CSV debe tener al menos 2 columnas.",
+    "exercise-selected-error": "Ejercicio seleccionado no válido o cerrado.",
+    "file-is-empty": "El archivo %fileName% está vacío.",
+    "fix-accounts-esp": "Corregir cuentas"
 }
