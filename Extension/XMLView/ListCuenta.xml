@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    This file is part of CorrigeCuentasES plugin for FacturaScripts.
+    FacturaScripts     Copyright (C) 2015-2026 Carlos Garcia Gomez <carlos@facturascripts.com>
+    CorrigeCuentasES   Copyright (C) 2026 Jose Antonio Cuello Principal <yopli2000@gmail.com>
+
+    Document   : ListCuenta.xml
+    Author     : Jose Antonio Cuello Principal <yopli2000@gmail.com>
+    Description:
+        Adds a modal to the ListCuenta view for selecting an exercise to fix missing accounts.
+-->
+<view>
+    <modals>
+        <group name="fix-accounts-esp" title="fix-accounts-esp" icon="fa-solid fa-wrench">
+            <column name="exercise" title="exercise" numcolumns="12" order="100">
+                <widget type="select" fieldname="codejercicio" required="true">
+                    <values source="ejercicios" fieldcode="codejercicio" fieldtitle="nombre"/>
+                </widget>
+            </column>
+        </group>
+    </modals>
+</view>

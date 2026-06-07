@@ -1,0 +1,43 @@
+# FacturaScripts
+Software de código abierto de facturación y contabilidad para pequeñas y medianas empresas.
+Software ERP de código abierto. Construido sobre PHP, utilizando componentes Symfony y Bootstrap 5.
+Fácil y potente.
+
+# CorrigeCuentasES
+Plugin para FacturaScripts que verifica y corrige las cuentas del plan contable español (niveles 1 a 4)
+en el ejercicio seleccionado, creando automáticamente las cuentas que falten tomando los datos del
+archivo `defaultPlan.csv` del Core.
+
+## Funcionamiento
+Desde el menú **Contabilidad → Cuentas**, aparece un botón **Corregir cuentas ESP** (solo visible para
+administradores). Al pulsarlo se abre un modal donde se selecciona el ejercicio a revisar.
+
+Al confirmar, el plugin comprueba cada cuenta de nivel 1 a 4 definida en el plan contable por defecto del
+país configurado en FacturaScripts. Las cuentas que ya existen en el ejercicio se dejan intactas; las que
+faltan se crean con la descripción y cuenta especial del CSV.
+
+## Nombre de carpeta
+Como con todos los plugins, la carpeta se debe llamar igual que el plugin. En este caso **CorrigeCuentasES**.
+
+## Más información
+<ul>
+    <li>General info: https://www.facturascripts.com</li>
+</ul>
+
+## Documentación / Issues / Feedback
+https://www.facturascripts.com
+
+## Otros plugins del mismo autor
+<ul>
+    <li>Amortizaciones: https://facturascripts.com/plugins/amortizaciones</li>
+    <li>Documentos Recurrentes: https://facturascripts.com/plugins/documentosrecurrentes</li>
+    <li>Informes Estadísticos: https://facturascripts.com/plugins/informesestadisticos</li>
+    <li>Pedidos Pendientes: https://facturascripts.com/plugins/pedidospendientes</li>
+    <li>Recursos Humanos: https://facturascripts.com/plugins/humanresources</li>
+    <li>Producción: https://facturascripts.com/plugins/produccion</li>
+</ul>
+
+## Enlaces de interés
+- [Cómo instalar plugins en FacturaScripts](https://facturascripts.com/publicaciones/como-instalar-un-plugin-en-facturascripts)
+- [Programa para hacer facturas gratis](https://facturascripts.com/programa-para-hacer-facturas)
+- [Cómo instalar FacturaScripts en Windows](https://facturascripts.com/instalar-windows)
