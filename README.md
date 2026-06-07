@@ -29,13 +29,17 @@ https://www.facturascripts.com
 
 ## Otros plugins del mismo autor
 <ul>
-    <li>Amortizaciones: https://facturascripts.com/plugins/amortizaciones</li>
     <li>Documentos Recurrentes: https://facturascripts.com/plugins/documentosrecurrentes</li>
-    <li>Informes Estadísticos: https://facturascripts.com/plugins/informesestadisticos</li>
-    <li>Pedidos Pendientes: https://facturascripts.com/plugins/pedidospendientes</li>
     <li>Recursos Humanos: https://facturascripts.com/plugins/humanresources</li>
     <li>Producción: https://facturascripts.com/plugins/produccion</li>
+    <li>Producto Pack: https://facturascripts.com/plugins/productopack</li>
+    <li>Pagos Múltiples: https://facturascripts.com/plugins/pagosmultiples</li>
+    <li>LawFirm: Solución sectorial para despachos de abogacía</li>
+    <li>CourseManagement: Solución sectorial para gestión de cursos de formación subvencionados</li>
+    <li>GestionVeterinaria: Solución sectorial para la administración de una clínica veterinaria</li>
 </ul>
+
+Más información en [ERP Developer](https://www.erpdeveloper.es)
 
 ## Enlaces de interés
 - [Cómo instalar plugins en FacturaScripts](https://facturascripts.com/publicaciones/como-instalar-un-plugin-en-facturascripts)
