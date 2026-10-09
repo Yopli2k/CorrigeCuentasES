@@ -20,24 +20,20 @@ faltan se crean con la descripción y cuenta especial del CSV.
 Como con todos los plugins, la carpeta se debe llamar igual que el plugin. En este caso **CorrigeCuentasES**.
 
 ## Más información
-<ul>
-    <li>General info: https://www.facturascripts.com</li>
-</ul>
+- [Información general](https://www.facturascripts.com)
 
 ## Documentación / Issues / Feedback
 https://www.facturascripts.com
 
 ## Otros plugins del mismo autor
-<ul>
-    <li>Documentos Recurrentes: https://facturascripts.com/plugins/documentosrecurrentes</li>
-    <li>Recursos Humanos: https://facturascripts.com/plugins/humanresources</li>
-    <li>Producción: https://facturascripts.com/plugins/produccion</li>
-    <li>Producto Pack: https://facturascripts.com/plugins/productopack</li>
-    <li>Pagos Múltiples: https://facturascripts.com/plugins/pagosmultiples</li>
-    <li>LawFirm: Solución sectorial para despachos de abogacía</li>
-    <li>CourseManagement: Solución sectorial para gestión de cursos de formación subvencionados</li>
-    <li>GestionVeterinaria: Solución sectorial para la administración de una clínica veterinaria</li>
-</ul>
+- [Documentos Recurrentes](https://facturascripts.com/plugins/documentosrecurrentes): Generación periódica de facturas, albaranes, pedidos y presupuestos de compra y venta
+- [Recursos Humanos](https://facturascripts.com/plugins/humanresources): Gestión del personal, sus datos laborales y control de presencia
+- [Producción](https://facturascripts.com/plugins/produccion): Fabricación de artículos a partir de otros del almacén mediante recetas
+- [Producto Pack](https://facturascripts.com/plugins/productopack): Productos formados por un conjunto de otros productos que se desglosan en los documentos
+- [Pagos Múltiples](https://facturascripts.com/plugins/pagosmultiples): Cobros y pagos de varios recibos en un único asiento contable y gestión de talones
+- [LawFirm](https://facturascripts.com/plugins/lawfirm): Solución sectorial para despachos de abogacía
+- CourseManagement: Solución sectorial para gestión de cursos de formación subvencionados
+- GestionVeterinaria: Solución sectorial para la administración de una clínica veterinaria
 
 Más información en [ERP Developer](https://www.erpdeveloper.es)
 
